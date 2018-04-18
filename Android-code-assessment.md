@@ -1,7 +1,7 @@
 # Summary
-Create an Android application written in Kotlin (but Java is also fine) that fetches JSON data from a API endpoint and displays it using a RecyclerView. 
+Create an Android application written in Kotlin (but Java is also fine) that fetches JSON data from an API endpoint and displays it using a RecyclerView. 
 
-_You may use any 3rd party_
+_You may use any 3rd party library_
 
 # Details
 
@@ -14,17 +14,17 @@ Use the following [public API](https://thedogapi.co.uk/documentation.php) to get
 ```json
 {
   "data": [
-  	{
-      "id": "_NTKEP-FNaR",
-      "url": "https://i.thedogapi.co.uk/_NTKEP-FNaR.jpg",
-      "time": "2017-06-29T03:14:02.391689",
-      "format": "jpeg",
-      "verified": "1",
-      "checked": "1"
-    }
-    … <more objects>
-    ]
-  }
+      {
+          "id": "_NTKEP-FNaR",
+          "url": "https://i.thedogapi.co.uk/_NTKEP-FNaR.jpg",
+          "time": "2017-06-29T03:14:02.391689",
+          "format": "jpeg",
+          "verified": "1",
+          "checked": "1"
+      }
+      … <more objects>
+  ]
+}
 ```
 
 # Features
