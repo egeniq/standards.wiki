@@ -1,7 +1,7 @@
 # Summary
-Create an Android application written in Kotlin (but Java is also fine) that fetches JSON data from an API endpoint and displays it using a RecyclerView. 
+Create an Android application written in Kotlin (but Java is also fine) that fetches a list of dogs from an API endpoint and displays it in a nice looking list using up-to-date common Android UI practices.
 
-_You may use any 3rd party library_
+_You may use any 3rd party library._
 
 # Details
 
@@ -27,9 +27,5 @@ Use the following [public API](https://thedogapi.co.uk/documentation.php) to get
 }
 ```
 
-# Features
-_Note: Spend no more than an hour per feature._
-
-1. Retrieve and print out the data received from the url above.
-2. Parse the data retrieved from the API into a list of objects
-3. Display your objects **images** in a RecyclerView, including the **time** value.
+# Time limit
+Spend no more than 3 hours on the app.
