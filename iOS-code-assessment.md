@@ -32,4 +32,4 @@ _Note: Spend no more than an hour per feature._
 
 1. Retrieve and print out the data received from the url above.
 2. Parse the data retrieved from the API into a list of objects
-3. Display your objects **images** in a UITableView or UICollectionView including the **time** value.
+3. Display your objects **images** in a UITableView or UICollectionView, including the **time** value.
