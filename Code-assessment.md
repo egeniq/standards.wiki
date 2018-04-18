@@ -31,15 +31,15 @@ Your assessment will be reviewed by our engineer(s), and will be judged by the f
 
 #### Backend
 
-- [PHP assessment](PHP code assessment)
+- [[PHP assessment|PHP code assessment]]
 
 #### iOS
 
-- [iOS assessment](iOS code assessment)
+- [[iOS assessment|iOS code assessment]]
 
 #### Android
 
-- [Android assessment](Android code assessment)
+- [[Android assessment|Android code assessment]]
 
 
 
