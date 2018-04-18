@@ -1,5 +1,5 @@
 # Summary
-Create an iOS application written in Swift that fetches JSON data from a API endpoint and displays it using a table view. 
+Create an iOS application written in Swift that fetches a list of dogs from an API endpoint and displays it in a nice looking list using up-to-date common iOS UI practices.
 
 _You may use any 3rd party_
 
@@ -27,9 +27,5 @@ Use the following [public API](https://thedogapi.co.uk/documentation.php) to get
   }
 ```
 
-# Features
-_Note: Spend no more than an hour per feature._
-
-1. Retrieve and print out the data received from the url above.
-2. Parse the data retrieved from the API into a list of objects
-3. Display your objects **images** in a UITableView or UICollectionView, including the **time** value.
+# Time limit
+Spend no more than 3 hours on the app.
