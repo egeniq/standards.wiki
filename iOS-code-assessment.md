@@ -1,7 +1,7 @@
 # Summary
-Create an iOS application written in Swift that fetches a list of dogs from an API endpoint and displays it in a nice looking list using up-to-date common iOS UI practices.
+Create an iOS application written in Swift that fetches a list of dogs from an API endpoint and displays it in a nice looking list using up-to-date common Android UI practices.
 
-_You may use any 3rd party_
+_You may use any 3rd party library._
 
 # Details
 
@@ -14,17 +14,17 @@ Use the following [public API](https://thedogapi.co.uk/documentation.php) to get
 ```json
 {
   "data": [
-  	{
-      "id": "_NTKEP-FNaR",
-      "url": "https://i.thedogapi.co.uk/_NTKEP-FNaR.jpg",
-      "time": "2017-06-29T03:14:02.391689",
-      "format": "jpeg",
-      "verified": "1",
-      "checked": "1"
-    }
-    … <more objects>
-    ]
-  }
+      {
+          "id": "_NTKEP-FNaR",
+          "url": "https://i.thedogapi.co.uk/_NTKEP-FNaR.jpg",
+          "time": "2017-06-29T03:14:02.391689",
+          "format": "jpeg",
+          "verified": "1",
+          "checked": "1"
+      }
+      … <more objects>
+  ]
+}
 ```
 
 # Time limit
