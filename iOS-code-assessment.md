@@ -1,5 +1,5 @@
 # Summary
-Create an iOS application written in Swift that fetches a list of dogs from an API endpoint and displays it in a nice looking list using up-to-date common Android UI practices.
+Create an iOS application written in Swift that fetches a list of dogs from an API endpoint and displays it in a nice looking list using up-to-date common iOS UI and architecture practices.
 
 _You may use any 3rd party library._
 
