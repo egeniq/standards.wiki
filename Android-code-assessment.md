@@ -5,24 +5,29 @@ _You may use any 3rd party library._
 
 # Details
 
-Use the following [public API](https://thedogapi.co.uk/documentation.php) to get JSON formatted data:
+Use the following [public API](https://alexwohlbruck.github.io/cat-facts/docs/) to get JSON formatted data:
 
-**URL:** ```(GET) https://api.thedogapi.co.uk/v2/dog.php?limit=100```
+**URL:** ```(GET) GET /facts/random?animal_type=cat&amount=2```
 
 **Sample Response:**
 
 ```json
-{
-  "data": [
-      {
-          "id": "_NTKEP-FNaR",
-          "url": "https://i.thedogapi.co.uk/_NTKEP-FNaR.jpg",
-          "time": "2017-06-29T03:14:02.391689",
-          "format": "jpeg",
-          "verified": "1",
-          "checked": "1"
-      }
-      … <more objects>
+[
+  {
+    "used": false,
+    "source": "api",
+    "type": "cat",
+    "deleted": false,
+    "_id": "591f98783b90f7150a19c19f",
+    "__v": 0,
+    "text": "A cat's jaw has only up and down motion; it does not have any lateral, side to side motion, like dogs and humans.",
+    "updatedAt": "2020-01-02T02:02:48.616Z",
+    "createdAt": "2018-01-04T01:10:54.673Z",
+    "status": {
+      "verified": true,
+      "sentCount": 1
+    },
+    … <more objects>
   ]
 }
 ```
