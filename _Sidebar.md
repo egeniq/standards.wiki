@@ -3,3 +3,4 @@
   * [[PHP Assessment|PHP code assessment]]
   * [[iOS Assessment|iOS code assessment]]
   * [[Android Assessment|Android code assessment]]
+  * [[Web Assessment|Web code assessment]]

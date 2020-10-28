@@ -41,6 +41,10 @@ Your assessment will be reviewed by our engineer(s), and will be judged by the f
 
 - [[Android assessment|Android code assessment]]
 
+#### WEB
+
+- [[Web assessment|Web code assessment]]
+
 
 
 
