@@ -9,7 +9,7 @@ Use the following [public API](https://alexwohlbruck.github.io/cat-facts/docs/) 
 
 **URL:** ```(GET) GET /facts/random?animal_type=cat&amount=2```
 
-**Sample Response:**
+**Sample Response:**s
 
 ```json
 [
