@@ -1,36 +1,11 @@
 # Summary
-Create an iOS application written in Swift that fetches a list of dogs from an API endpoint and displays it in a nice looking list using up-to-date common iOS UI practices.
+Create an iOS application written in Swift that fetches a list of cats from an API endpoint and displays it in a nice looking list using up-to-date common iOS UI practices.
 
 _You may use any 3rd party library._
 
 # Details
 
-Use the following [public API](https://alexwohlbruck.github.io/cat-facts/docs/) to get JSON formatted data:
-
-**URL:** ```(GET) GET /facts/random?animal_type=cat&amount=2```
-
-**Sample Response:**
-
-```json
-[
-  {
-    "used": false,
-    "source": "api",
-    "type": "cat",
-    "deleted": false,
-    "_id": "591f98783b90f7150a19c19f",
-    "__v": 0,
-    "text": "A cat's jaw has only up and down motion; it does not have any lateral, side to side motion, like dogs and humans.",
-    "updatedAt": "2020-01-02T02:02:48.616Z",
-    "createdAt": "2018-01-04T01:10:54.673Z",
-    "status": {
-      "verified": true,
-      "sentCount": 1
-    },
-    … <more objects>
-  ]
-}
-```
+Use the [TheCatAPI](https://developers.thecatapi.com/) to get a list of cat breeds and show one image for each breed. (You may need to obtain an authentication key which can be done at the [main site](https://thecatapi.com/).)
 
 # Time limit
 Spend no more than 3 hours on the app.
