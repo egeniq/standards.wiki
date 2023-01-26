@@ -27,4 +27,4 @@ Use a specific database such as DynamoDB or MySQL (feel free to use another DB) 
 Please submit your code along with a written explanation of your choices and approach.
 
 # Time limit
-Spend no more than 3 hours on the app.
+Spend no more than 3 hours on the API.
