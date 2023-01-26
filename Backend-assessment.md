@@ -1,18 +1,18 @@
 # Summary
-Build a simple RESTful cat API using a framework such as [Express](https://expressjs.com/) or [Serverless](https://www.serverless.com/), but feel free to use another framework of your choice.
+Build a simple cat API using a framework of your choice.
 
 # Details
-The API should have the following endpoints:
+The API should support the following use cases:
 
-- `GET /breeds`: returns a paginated list of cat breeds in JSON format. The amount of items per page can be provided through a query parameter, but it should never exceed 50 items.
-- `GET /breeds/:id`: returns the details of a single cat breed in JSON format or a 404 when the breed can not be found.
-- `POST /breeds`: creates a new cat breed after validating the input
-- `PUT /breeds/:id`: updates an existing cat breed after validating the input
-- `DELETE /breeds/:id`: deletes an existing cat breed
+- Return a paginated list of cat breeds. The amount of items per page should be configurable by the API consumer, but it should never exceed 50 items.
+- Returns the details of a single cat breed, and respond accordingly when the cat breed can not be found.
+- Create a new cat breed after validating the input
+- Update an existing cat breed after validating the input
+- Delete an existing cat breed
 
 The endpoints for creating, updating and deleting cat breeds should be protected with an authentication method of your choice.
 
-The JSON structure of a cat breed should match the following structure:
+The structure of a cat breed should match the following structure:
 
 - id: a unique UUID
 - name: breed name, e.g. Ragdoll
@@ -22,7 +22,7 @@ The JSON structure of a cat breed should match the following structure:
 - description: a textual description of the breeds, e.g. Ragdolls love their people, greeting them at the door, following them around the house, and leaping into a lap
 - image: a HTTPS link to an image of the cat breed
 
-Use a specific database such as DynamoDB or MySQL (feel free to use another DB) to store the items, and include tests for the endpoints using a testing framework such as Jest or Mocha.
+Use a database of your choice to store the items, and include tests for the endpoints using a testing framework.
 
 Please submit your code along with a written explanation of your choices and approach.
 
