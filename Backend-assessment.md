@@ -27,4 +27,4 @@ Use a specific database such as DynamoDB or MySQL (feel free to use another DB) 
 Please submit your code along with a written explanation of your choices and approach.
 
 # Time limit
-Spend no more than 3 hours on the API.
+Because time constrains within a project is a daily factor we all struggle with, please don't spent more than 3 hours on your assessment. We just want to get a sense of your thought process and development skills. If there are features you don't have time to implement, Use pseudo code to describe the intended behavior.
