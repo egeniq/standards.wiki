@@ -4,11 +4,11 @@ Build a simple RESTful cat API using a framework such as [Express](https://expre
 # Details
 The API should have the following endpoints:
 
-- `GET /breeds`: returns a list of cat breeds in JSON format
-- `GET /breeds/:id`: returns the details of a single cat breed in JSON format
-- `POST /breeds`: creates a new cat breed
-- `PUT /breeds/:id`: updates an existing cat breed
-- `DELETE /breeds/:id`: deletes an existing item
+- `GET /breeds`: returns a paginated list of cat breeds in JSON format. The amount of items per page can be provided through a query parameter, but it should never exceed 50 items.
+- `GET /breeds/:id`: returns the details of a single cat breed in JSON format or a 404 when the breed can not be found.
+- `POST /breeds`: creates a new cat breed after validating the input
+- `PUT /breeds/:id`: updates an existing cat breed after validating the input
+- `DELETE /breeds/:id`: deletes an existing cat breed
 
 The endpoints for creating, updating and deleting cat breeds should be protected with an authentication method of your choice.
 
