@@ -20,7 +20,7 @@ Include the following items in your documentation (`README`):
 
 Your assessment will be reviewed by our engineer(s), and will be judged by the following criteria:
 
-* **Is it clair enough:** Does it explain the problem and the solution you choose?
+* **Is it clear enough:** Does it explain the problem and the solution you choose?
 * **Task achieved:** Does the app do what was asked?
 * **Technical choices:** Do choices of libraries, databases, architecture seem appropriate to solve the task?
 * **Design:** Is the UX/UI understandable and clear to use?
