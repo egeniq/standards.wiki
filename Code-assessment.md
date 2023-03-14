@@ -7,7 +7,7 @@ Select your platform specific assessment and create a new git repo for that proj
 
 #### Time Constraint
 
-Because time constrains within a project is a daily factor we all strugle with, you can't spent more than 3 hours on your assessment. We just want to get a sense of your thought process and development skills. If there are features you don't have time to implement, Use pseudo code to describe the intended behavior.
+Because time constrains within a project is a daily factor we all strugle with, you can't spent more than 3 hours on your assessment. We just want to get a sense of your thought process and development skills. If there are features you don't have time to implement use pseudo code to describe the intended behavior.
 
 #### Documentation
 
