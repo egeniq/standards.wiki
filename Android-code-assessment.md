@@ -1,35 +1,65 @@
 # Summary
-Create an Android application written in Kotlin (but Java is also fine) that fetches a list of dogs from an API endpoint and displays it in a nice looking list using up-to-date common Android UI practices.
+Create an Android application written in Kotlin that fetches a list of cats from an API endpoint and displays it in a nice looking list using up-to-date common Android UI practices.
 
 _You may use any 3rd party library._
 
 # Details
 
-Use the following [public API](https://alexwohlbruck.github.io/cat-facts/docs/) to get JSON formatted data:
+Use the [TheCatAPI](https://developers.thecatapi.com/) to get a list of cat breeds and show one image for each breed. (You may need to obtain an authentication key which can be done at the [main site](https://thecatapi.com/).)
 
-**URL:** ```(GET) GET /facts/random?animal_type=cat&amount=2```
+    [GET] https://api.thecatapi.com/v1/breeds/?page=1&limit=12
 
-**Sample Response:**
-
-```json
+```
 [
-  {
-    "used": false,
-    "source": "api",
-    "type": "cat",
-    "deleted": false,
-    "_id": "591f98783b90f7150a19c19f",
-    "__v": 0,
-    "text": "A cat's jaw has only up and down motion; it does not have any lateral, side to side motion, like dogs and humans.",
-    "updatedAt": "2020-01-02T02:02:48.616Z",
-    "createdAt": "2018-01-04T01:10:54.673Z",
-    "status": {
-      "verified": true,
-      "sentCount": 1
+    {
+        "weight": {
+            "imperial": "6 - 11",
+            "metric": "3 - 5"
+        },
+        "id": "bomb",
+        "name": "Bombay",
+        "cfa_url": "http://cfa.org/Breeds/BreedsAB/Bombay.aspx",
+        "vetstreet_url": "http://www.vetstreet.com/cats/bombay",
+        "vcahospitals_url": "https://vcahospitals.com/know-your-pet/cat-breeds/bombay",
+        "temperament": "Affectionate, Dependent, Gentle, Intelligent, Playful",
+        "origin": "United States",
+        "country_codes": "US",
+        "country_code": "US",
+        "description": "The the golden eyes and the shiny black coa of the Bopmbay is absolutely striking. Likely to bond most with one family member, the Bombay will follow you from room to room and will almost always have something to say about what you are doing, loving attention and to be carried around, often on his caregiver's shoulder.",
+        "life_span": "12 - 16",
+        "indoor": 0,
+        "lap": 1,
+        "alt_names": "Small black Panther",
+        "adaptability": 5,
+        "affection_level": 5,
+        "child_friendly": 4,
+        "dog_friendly": 5,
+        "energy_level": 3,
+        "grooming": 1,
+        "health_issues": 3,
+        "intelligence": 5,
+        "shedding_level": 3,
+        "social_needs": 4,
+        "stranger_friendly": 4,
+        "vocalisation": 5,
+        "experimental": 0,
+        "hairless": 0,
+        "natural": 0,
+        "rare": 0,
+        "rex": 0,
+        "suppressed_tail": 0,
+        "short_legs": 0,
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Bombay_(cat)",
+        "hypoallergenic": 0,
+        "reference_image_id": "5iYq9NmT1",
+        "image": {
+            "id": "5iYq9NmT1",
+            "width": 1250,
+            "height": 650,
+            "url": "https://cdn2.thecatapi.com/images/5iYq9NmT1.jpg"
+        }
     },
-    … <more objects>
-  ]
-}
+...
 ```
 
 # Time limit
