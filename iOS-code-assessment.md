@@ -1,7 +1,7 @@
 # Summary
 Create an iOS application written in Swift that fetches a list of cats from an API endpoint and displays it in a nice looking list using up-to-date common iOS UI practices.
 
-The goal of the assessment is to demonstrate how you, as a developer, structure a scalable app, which design patterns you employ, and how you make decisions regarding the data model, security, and user experience.
+The goal of the assessment is to demonstrate how you, as a developer, structure a scalable app, which design patterns you employ, and how you make decisions regarding the architecture, the data layer, security, and user experience.
 
 _You may use any 3rd party library._
 
